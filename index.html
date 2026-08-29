@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dorm Calendar</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 4rem 1.5rem;
+        background: #0d1014;
+        color: #eef2f7;
+      }
+      h1 { font-size: 2rem; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
+      .sub { color: #8794a4; margin-bottom: 2.5rem; }
+      h2 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+      ul { padding-left: 1.2rem; }
+      li { margin: 0.35rem 0; }
+      a { color: #6ea8fe; }
+      code { background: #1b212a; padding: 2px 6px; border-radius: 5px; font-size: 0.9em; }
+      footer { margin-top: 3rem; color: #5c6773; font-size: 0.9rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Dorm Calendar</h1>
+    <p class="sub">A self-hosted, always-on wall display that mirrors Google Calendar.</p>
+
+    <p>
+      Dorm Calendar turns a spare monitor and a Raspberry Pi into a calendar board for a room.
+      It runs entirely on hardware you own — there is no hosted service, no account to create,
+      and no server of ours involved at any point.
+    </p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Shows a month grid of your Google Calendar events, each calendar in its own colour</li>
+      <li>Highlights today and lists what is on today and tomorrow</li>
+      <li>Refreshes on its own and rolls over at midnight</li>
+      <li>Dims itself overnight and guards against screen burn-in</li>
+    </ul>
+
+    <h2>Access it requests</h2>
+    <p>
+      A single read-only scope, <code>calendar.readonly</code>. The application cannot create,
+      change, or delete anything in your calendar.
+    </p>
+
+    <h2>Privacy</h2>
+    <p>See the <a href="privacy.html">privacy policy</a>.</p>
+
+    <footer>
+      Source: <a href="https://github.com/SahirSSharma">github.com/SahirSSharma</a>
+    </footer>
+  </body>
+</html>
